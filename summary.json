@@ -1,0 +1,35 @@
+{
+  "row_count": 100,
+  "numeric_summary": {
+    "tenure_months": {
+      "mean": 31.57,
+      "min": 1.0,
+      "max": 60.0
+    },
+    "monthly_spend": {
+      "mean": 238.79199999999997,
+      "min": 21.34,
+      "max": 496.21
+    },
+    "logins_30d": {
+      "mean": 17.45,
+      "min": 0.0,
+      "max": 35.0
+    },
+    "support_tickets": {
+      "mean": 5.13,
+      "min": 0.0,
+      "max": 10.0
+    },
+    "churn_probability": {
+      "mean": 0.4661,
+      "min": 0.018,
+      "max": 0.978
+    },
+    "relationship_health": {
+      "mean": 0.48025933333333326,
+      "min": 0.11655499999999999,
+      "max": 0.7864966666666666
+    }
+  }
+}
